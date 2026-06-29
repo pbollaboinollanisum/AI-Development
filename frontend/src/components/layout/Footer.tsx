@@ -10,9 +10,9 @@ export function Footer() {
           <div className="col-span-1 md:col-span-1">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-lg">T</span>
+                <span className="text-white font-bold text-lg">P</span>
               </div>
-              <span className="text-xl font-bold text-gray-900">TradeFlow</span>
+              <span className="text-xl font-bold text-gray-900">Paper Trading</span>
             </div>
             <p className="text-sm text-gray-500 mb-6">
               Empowering a new generation of investors with lightning-fast tools and real-time insights.
@@ -60,7 +60,7 @@ export function Footer() {
         
         <div className="pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-500">
-            &copy; {currentYear} TradeFlow Platform. All rights reserved.
+            &copy; {currentYear} Paper Trading Platform. All rights reserved.
           </p>
         </div>
       </Container>

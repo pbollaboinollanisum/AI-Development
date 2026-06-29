@@ -8,10 +8,10 @@ export function Header() {
       <Container className="flex items-center justify-between h-16">
         <div className="flex-shrink-0 flex items-center gap-2">
           <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-lg">T</span>
+            <span className="text-white font-bold text-lg">P</span>
           </div>
           <Link to="/" className="text-xl font-bold text-gray-900">
-            TradeFlow
+            Paper Trading
           </Link>
         </div>
         

@@ -3,7 +3,7 @@ import { SectionTitle } from '../ui/SectionTitle';
 
 const testimonials = [
   {
-    content: "Since switching to TradeFlow, my order execution time has dropped significantly. The intuitive interface makes it easy to monitor my entire portfolio at a glance.",
+    content: "Since switching to Paper Trading, my order execution time has dropped significantly. The intuitive interface makes it easy to monitor my entire portfolio at a glance.",
     author: "Sarah Jenkins",
     role: "Day Trader",
     initials: "SJ"
@@ -15,7 +15,7 @@ const testimonials = [
     initials: "MC"
   },
   {
-    content: "Security was my biggest concern when choosing a new platform. TradeFlow's transparent security practices and robust authentication give me complete peace of mind.",
+    content: "Security was my biggest concern when choosing a new platform. Paper Trading's transparent security practices and robust authentication give me complete peace of mind.",
     author: "Elena Rodriguez",
     role: "Long-term Investor",
     initials: "ER"

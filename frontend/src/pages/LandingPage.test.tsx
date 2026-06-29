@@ -19,7 +19,7 @@ describe('LandingPage', () => {
 
   it('renders the Header', () => {
     renderWithRouter();
-    expect(screen.getAllByText('TradeFlow')[0]).toBeInTheDocument();
+    expect(screen.getAllByText('Paper Trading')[0]).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Log in/i })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Sign up/i })).toBeInTheDocument();
   });
@@ -38,7 +38,7 @@ describe('LandingPage', () => {
 
   it('renders the Why Choose Us section', () => {
     renderWithRouter();
-    expect(screen.getByText('Why choose TradeFlow?')).toBeInTheDocument();
+    expect(screen.getByText('Why choose Paper Trading?')).toBeInTheDocument();
     expect(screen.getByText('Low Latency')).toBeInTheDocument();
   });
 

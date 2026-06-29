@@ -7,7 +7,7 @@ from app.config.settings import settings
 def create_app() -> FastAPI:
     app = FastAPI(
         title=settings.project_name,
-        description="A production-ready trading platform skeleton",
+        description="A production-ready paper trading platform skeleton",
         version="0.1.0",
     )
 
