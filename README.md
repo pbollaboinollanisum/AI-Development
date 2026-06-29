@@ -1,6 +1,6 @@
-# Trading Platform
+# Paper Trading Platform
 
-A modern, production-ready trading platform skeleton based on a Jira-driven development workflow.
+A modern, production-ready paper trading platform skeleton based on a Jira-driven development workflow.
 
 ## Architecture
 - **Backend:** FastAPI, Python 3.13, Async SQLAlchemy, SQLite

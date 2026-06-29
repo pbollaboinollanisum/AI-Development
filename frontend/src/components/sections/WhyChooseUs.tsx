@@ -31,7 +31,7 @@ export function WhyChooseUs() {
         <div className="flex flex-col lg:flex-row gap-16 items-center">
           <div className="lg:w-1/2">
             <SectionTitle 
-              title="Why choose TradeFlow?" 
+              title="Why choose Paper Trading?" 
               subtitle="We've built our platform from the ground up to solve the most common frustrations traders face."
               align="left"
             />

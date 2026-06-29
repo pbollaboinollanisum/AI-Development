@@ -8,7 +8,7 @@ test.describe('Landing Page', () => {
   });
 
   test('Home page loads with correct title', async ({ page }) => {
-    await expect(page).toHaveTitle(/frontend/);
+    await expect(page).toHaveTitle(/Paper Trading/);
   });
 
   test('Navigation is visible', async ({ page }) => {
